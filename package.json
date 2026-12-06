@@ -28,10 +28,6 @@
   "type": "commonjs",
   "main": "./lib/index.js",
   "types": "./types/index.d.ts",
-  "files": [
-    "lib/**/*",
-    "types/**/*"
-  ],
   "scripts": {
     "lint": "npx @biomejs/biome check",
     "lint:fix": "npx @biomejs/biome check --write",
