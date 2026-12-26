@@ -33,7 +33,7 @@
     "lint:fix": "npx @biomejs/biome check --write",
     "test": "npm run test:unit && npm run test:types",
     "test:coverage": "c8 --100 npm run test:unit",
-    "test:types": "tstyche",
+    "test:types": "tstyche --target \">=6.0 <8.0\"",
     "test:unit": "node --test"
   },
   "c8": {
@@ -50,8 +50,8 @@
     "@types/node": "^26.1.2",
     "c8": "^12.0.0",
     "node-forge": "^1.4.0",
-    "tstyche": "^7.2.2",
-    "typescript": "^7.0.2"
+    "tstyche": "^8.0.0",
+    "typescript": "^7.1.2"
   },
   "publishConfig": {
     "access": "public"
